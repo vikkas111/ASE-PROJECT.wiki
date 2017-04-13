@@ -52,6 +52,12 @@
 ## Criminals details in the police module
 ![](https://github.com/vikkas111/ASE-PROJECT/blob/master/Increment%203/DOCUMENTATION/application%20screenshots/Screenshot_20170410-222751.png)
 
+## Public homepage
+![](https://github.com/vikkas111/ASE-PROJECT/blob/master/Increment%203/DOCUMENTATION/application%20screenshots/Screenshot_20170310-233256.png)
+
+## Search for criminals details in public module
+![](https://github.com/vikkas111/ASE-PROJECT/blob/master/Increment%203/DOCUMENTATION/application%20screenshots/Screenshot_20170410-222709.png)
+
 
 
 
