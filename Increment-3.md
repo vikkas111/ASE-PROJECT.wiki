@@ -28,8 +28,29 @@
 ![](https://github.com/vikkas111/ASE-PROJECT/blob/master/Increment%203/DOCUMENTATION/wireframes/Screenshot_20170310-233215%20(1).png)
 
 
-# 
+# Police database application screenshots
 
+## Login page
+![](https://github.com/vikkas111/ASE-PROJECT/blob/master/Increment%203/DOCUMENTATION/application%20screenshots/Screenshot_20170325-152456.png)
+
+## Registration page
+![](https://github.com/vikkas111/ASE-PROJECT/blob/master/Increment%203/DOCUMENTATION/application%20screenshots/Screenshot_20170325-152517.png)
+
+## Homepage of the application
+![](https://github.com/vikkas111/ASE-PROJECT/blob/master/Increment%203/DOCUMENTATION/application%20screenshots/Screenshot_20170310-232734.png)
+
+## Police home page
+![](https://github.com/vikkas111/ASE-PROJECT/blob/master/Increment%203/DOCUMENTATION/application%20screenshots/Screenshot_20170310-233132.png)
+
+## uploading crime from the police module
+![](https://github.com/vikkas111/ASE-PROJECT/blob/master/Increment%203/DOCUMENTATION/application%20screenshots/Screenshot_20170310-233148.png)
+
+![](https://github.com/vikkas111/ASE-PROJECT/blob/master/Increment%203/DOCUMENTATION/application%20screenshots/Screenshot_20170310-233156.png)
+
+![](https://github.com/vikkas111/ASE-PROJECT/blob/master/Increment%203/DOCUMENTATION/application%20screenshots/Screenshot_20170310-233215%20(2).png)
+
+## Criminals details in the police module
+![](https://github.com/vikkas111/ASE-PROJECT/blob/master/Increment%203/DOCUMENTATION/application%20screenshots/Screenshot_20170410-222751.png)
 
 
 
