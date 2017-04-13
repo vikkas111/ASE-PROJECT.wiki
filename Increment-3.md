@@ -61,7 +61,7 @@
 ## Selecting criminal records to send report 
 ![](https://github.com/vikkas111/ASE-PROJECT/blob/master/Increment%203/DOCUMENTATION/application%20screenshots/publi.png)
 
-![](https://github.com/vikkas111/ASE-PROJECT/blob/master/Increment%203/DOCUMENTATION/application%20screenshots/Screenshot_20170410-222451.png)
+![](https://github.com/vikkas111/ASE-PROJECT/blob/master/Increment%203/DOCUMENTATION/application%20screenshots/report.png)
 
 
 
